@@ -6,6 +6,7 @@ export default defineConfig({
   build: {
     outDir: "dist/react",
     emptyOutDir: true,
+    minify: "esbuild",
     lib: {
       entry: "src/lumina.ts",
       name: "MomentumLumina",
