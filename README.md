@@ -1,20 +1,26 @@
 # Momentum Strategies LLC website
 
-The source for the Momentum Strategies LLC website. The static page lives in `dist/`; the interactive navigation is a React, TypeScript, Tailwind CSS, and Motion component in `components/ui/` and `src/`.
+The source for the Momentum Strategies LLC landing page, deployed at
+https://byteeex.github.io/momentum-strategies-llc/.
+
+The page is static HTML in `dist/index.html`. The Lumina visual system lives in
+`src/lumina.css`; interaction, reveal motion, and the optional Three.js
+background live in `src/lumina.ts` and `src/weave.ts`.
 
 ## Local development
 
 ```bash
 npm ci
 npm run build
+python -m http.server 4173 --directory dist
 ```
 
-Serve the `dist/` directory with any static HTTP server. The build updates `dist/react/`.
+The build writes optimized JavaScript and CSS to `dist/react/`. All asset
+URLs are relative so the site works under the GitHub Pages repository path.
+The background falls back to the static charcoal and gold treatment on
+smaller screens, reduced-motion devices, or browsers without WebGL.
 
 ## Deployment
 
-Pushing to `main` runs the GitHub Pages workflow, builds the interactive navigation, and publishes `dist/`. The project uses relative asset URLs so it works under the repository path.
-
-## Icon sources
-
-Agency and SBA program symbols in the animated strip and cards are adapted from [Lucide](https://lucide.dev/icons) and used under the ISC license in [dist/assets/LUCIDE-LICENSE.txt](dist/assets/LUCIDE-LICENSE.txt). They are descriptive icons, not official agency seals or certification badges. Agency and program names do not imply endorsement or certification of Momentum Strategies.
+Pushing to `main` runs the GitHub Pages workflow and publishes `dist/`.
+See `PHOTO-CREDITS.md` and `VIDEO_SOURCE.md` for the existing media sources.
