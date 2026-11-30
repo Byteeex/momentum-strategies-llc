@@ -70,9 +70,19 @@ main,.site-footer,.site-header{position:relative;z-index:1}
 .gold-button span{font-size:18px;line-height:1}
 .hero-bottom{position:absolute;bottom:38px;left:48px;right:48px;display:flex;justify-content:space-between;gap:20px;color:var(--text-secondary);font:600 9px "Public Sans",sans-serif;letter-spacing:.22em;z-index:2}
 .agency-band{background:#0c0c0c;border-bottom:1px solid var(--border)}
-.agency-band-inner{min-height:105px;display:flex;align-items:center;justify-content:space-between;gap:30px}
-.agency-band p:last-child{color:rgba(255,255,255,.58);font:400 clamp(.86rem,1.2vw,1rem) "Space Grotesk",sans-serif;letter-spacing:.12em;white-space:nowrap}
-.agency-band p:last-child span{color:var(--accent);margin:0 17px}
+.agency-band-heading{padding:27px 0 20px}
+.agency-marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);padding-bottom:29px}
+.agency-track{display:flex;width:max-content}
+.agency-track.is-ready{animation:agency-marquee 38s linear infinite}
+.agency-marquee:hover .agency-track{animation-play-state:paused}
+.agency-set{display:flex;gap:12px;padding-right:12px;flex:none}
+.agency-pill{min-width:220px;display:flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid rgba(197,160,89,.2);background:rgba(255,255,255,.025)}
+.agency-symbol{width:42px;height:42px;flex:none;display:grid;place-items:center;border:1px solid rgba(197,160,89,.3);color:var(--accent);transform:rotate(45deg)}
+.agency-symbol svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transform:rotate(-45deg)}
+.agency-copy{display:flex;flex-direction:column;gap:3px;white-space:nowrap}
+.agency-copy b{color:#fff;font:600 12px "Space Grotesk",sans-serif;letter-spacing:.04em}
+.agency-copy small{color:rgba(255,255,255,.5);font:400 10px "Public Sans",sans-serif}
+@keyframes agency-marquee{to{transform:translateX(-50%)}}
 .content-section{padding:148px 0;position:relative;border-bottom:1px solid var(--border);background:rgba(8,8,8,.78)}
 .section-heading{max-width:900px;margin-bottom:66px}
 .section-heading h2{font-size:clamp(3.8rem,6.2vw,6.5rem);line-height:1.03;margin:26px 0 30px}
@@ -85,7 +95,7 @@ main,.site-footer,.site-header{position:relative;z-index:1}
 .service-image img{width:100%;height:100%;display:block;object-fit:cover;filter:grayscale(.65) brightness(.6);transition:filter .5s var(--ease-lumina),transform .5s var(--ease-lumina)}
 .service-card:hover .service-image img{filter:grayscale(0) brightness(.8);transform:scale(1.035)}
 .service-body{padding:29px 23px 32px;min-height:205px}
-.card-index,.program-code{color:var(--accent);font:600 9px "Public Sans",sans-serif;letter-spacing:.25em}
+.card-index{color:var(--accent);font:600 9px "Public Sans",sans-serif;letter-spacing:.25em}
 .service-body h3{font-size:1.45rem;margin:28px 0 10px;line-height:1.2}
 .service-body p,.program-card p{font-size:.87rem;color:rgba(255,255,255,.46)}
 .approach-section{background:rgba(14,14,14,.88)}
@@ -117,7 +127,13 @@ main,.site-footer,.site-header{position:relative;z-index:1}
 .program-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .program-card{min-height:270px;padding:33px 29px;display:flex;flex-direction:column;align-items:flex-start;transition:border-color .5s var(--ease-lumina),transform .5s var(--ease-lumina)}
 .program-card:hover{border-color:rgba(197,160,89,.5);transform:translateY(-4px)}
-.program-code{font-size:.8rem;letter-spacing:.13em;border-bottom:1px solid var(--accent);padding-bottom:14px}
+.program-emblem{width:96px;height:96px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--accent);margin-bottom:28px}
+.program-emblem::before,.program-emblem::after,.program-emblem i{content:"";position:absolute;border:1px solid rgba(197,160,89,.3);border-top-color:var(--accent);border-radius:50%;inset:0;animation:emblem-spin 16s linear infinite;pointer-events:none}
+.program-emblem::after{inset:10px;border-color:rgba(232,208,163,.2);border-right-color:var(--accent-soft);animation-direction:reverse;animation-duration:12s}
+.program-emblem i{inset:20px;border-color:rgba(197,160,89,.15);border-bottom-color:var(--accent);animation-duration:10s}
+.program-emblem svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;z-index:1}
+.program-emblem span{font:600 9px "Public Sans",sans-serif;letter-spacing:.08em;z-index:1}
+@keyframes emblem-spin{to{transform:rotate(360deg)}}
 .program-card h3{font-size:1.4rem;line-height:1.22;margin:auto 0 14px}
 .about-section{background:rgba(13,13,13,.92)}
 .about-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
@@ -155,7 +171,6 @@ main,.site-footer,.site-header{position:relative;z-index:1}
   .service-grid,.program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .service-image{height:260px}
   .approach-layout{gap:40px}
-  .agency-band p:last-child span{margin:0 8px}
   .contact-layout{grid-template-columns:1fr 360px;gap:45px}
 }
 @media(max-width:760px){
@@ -180,8 +195,9 @@ main,.site-footer,.site-header{position:relative;z-index:1}
   .hero-description{font-size:1.12rem;max-width:460px}
   .hero-actions{gap:20px;flex-wrap:wrap}
   .hero-bottom{left:22px;right:22px;bottom:25px;font-size:7px}
-  .agency-band-inner{min-height:100px;display:block;padding-block:25px}
-  .agency-band p:last-child{font-size:.78rem;margin-top:18px;white-space:normal;line-height:2}
+  .agency-band-heading{padding:24px 0 17px}
+  .agency-marquee{padding-bottom:24px}
+  .agency-pill{min-width:205px}
   .content-section{padding:98px 0}
   .section-heading{margin-bottom:43px}
   .section-heading h2{font-size:clamp(3rem,10vw,5rem)}
@@ -218,7 +234,12 @@ main,.site-footer,.site-header{position:relative;z-index:1}
   .metric-grid span{font-size:.73rem}
   .case-study{padding:28px 22px}
   .case-study h3{font-size:2.35rem}
-  .program-card{min-height:205px}
+  .program-card{min-height:230px}
+  .program-emblem{width:76px;height:76px;margin-bottom:20px}
+  .program-emblem::after{inset:8px}
+  .program-emblem i{inset:16px}
+  .program-emblem svg{width:24px;height:24px}
+  .program-emblem span{font-size:7px}
   .about-photo{height:330px}
   .contact-section h2{font-size:clamp(3.2rem,12vw,4.5rem)}
   .contact-card{padding:28px 23px}
@@ -230,4 +251,7 @@ main,.site-footer,.site-header{position:relative;z-index:1}
   *,*::before,*::after{transition-duration:.01ms!important}
   .hero-video{display:none}
   #weave-canvas{display:none}
+  .agency-track.is-ready,.program-emblem::before,.program-emblem::after,.program-emblem i{animation:none}
+  .agency-marquee{overflow-x:auto;mask-image:none}
+  .agency-set[aria-hidden="true"]{display:none}
 }

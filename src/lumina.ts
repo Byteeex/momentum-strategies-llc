@@ -8,6 +8,15 @@ const year = document.querySelector<HTMLElement>("#year");
 
 if (year) year.textContent = String(new Date().getFullYear());
 
+const agencySet = document.querySelector<HTMLElement>(".agency-set");
+const agencyTrack = agencySet?.parentElement;
+if (agencySet && agencyTrack) {
+  const duplicate = agencySet.cloneNode(true) as HTMLElement;
+  duplicate.setAttribute("aria-hidden", "true");
+  agencyTrack.append(duplicate);
+  agencyTrack.classList.add("is-ready");
+}
+
 if ("IntersectionObserver" in window) {
   root.classList.add("js");
   const observer = new IntersectionObserver(

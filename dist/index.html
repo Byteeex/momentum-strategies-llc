@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200;0,400;1,200;1,400&family=Public+Sans:wght@400;600;700&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="react/lumina.css?v=hero-centered">
-  <script type="module" src="react/lumina.js?v=hero-centered"></script>
+  <link rel="stylesheet" href="react/lumina.css?v=moving-icons">
+  <script type="module" src="react/lumina.js?v=moving-icons"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -47,9 +47,21 @@
     </section>
 
     <section class="agency-band" aria-label="Federal agency landscape">
-      <div class="section-shell agency-band-inner">
-        <p class="eyebrow">FEDERAL LANDSCAPE</p>
-        <p>DoD <span>↗</span> VA <span>↗</span> GSA <span>↗</span> USACE <span>↗</span> NAVFAC <span>↗</span> NPS</p>
+      <div class="section-shell agency-band-heading"><p class="eyebrow">FEDERAL LANDSCAPE</p></div>
+      <div class="agency-marquee" aria-label="Federal agencies and small business programs">
+        <div class="agency-track">
+          <div class="agency-set">
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#dod"></use></svg></span><span class="agency-copy"><b>DoD</b><small>Department of Defense</small></span></span>
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#va"></use></svg></span><span class="agency-copy"><b>VA</b><small>Veterans Affairs</small></span></span>
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#gsa"></use></svg></span><span class="agency-copy"><b>GSA</b><small>General Services</small></span></span>
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#usace"></use></svg></span><span class="agency-copy"><b>USACE</b><small>Army Corps of Engineers</small></span></span>
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#navfac"></use></svg></span><span class="agency-copy"><b>NAVFAC</b><small>Naval Facilities</small></span></span>
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#nps"></use></svg></span><span class="agency-copy"><b>NPS</b><small>National Park Service</small></span></span>
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#sba"></use></svg></span><span class="agency-copy"><b>SBA</b><small>Small Business Administration</small></span></span>
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#sb"></use></svg></span><span class="agency-copy"><b>SB</b><small>Small Business</small></span></span>
+            <span class="agency-pill"><span class="agency-symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="assets/icon-sprite.svg#sdvosb"></use></svg></span><span class="agency-copy"><b>SDVOSB</b><small>Veteran-owned pathway</small></span></span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -133,10 +145,10 @@
           <p>We help eligible firms pursue SBA programs. Agencies determine approval.</p>
         </div>
         <div class="program-grid">
-          <article class="program-card glass" data-reveal style="--delay:.1s"><span class="program-code">SDVOSB</span><h3>Service-disabled veteran-owned</h3><p>For qualified veteran-owned firms.</p></article>
-          <article class="program-card glass" data-reveal style="--delay:.2s"><span class="program-code">8(a)</span><h3>Business Development Program</h3><p>Application and market access planning.</p></article>
-          <article class="program-card glass" data-reveal style="--delay:.3s"><span class="program-code">HUBZONE</span><h3>Historically underutilized business zones</h3><p>Location and workforce eligibility.</p></article>
-          <article class="program-card glass" data-reveal style="--delay:.4s"><span class="program-code">WOSB</span><h3>Women-owned small business</h3><p>Documentation and positioning.</p></article>
+          <article class="program-card glass" data-reveal style="--delay:.1s"><div class="program-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icon-sprite.svg#sdvosb"></use></svg><span>SDVOSB</span><i></i></div><h3>Service-disabled veteran-owned</h3><p>For qualified veteran-owned firms.</p></article>
+          <article class="program-card glass" data-reveal style="--delay:.2s"><div class="program-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icon-sprite.svg#eighta"></use></svg><span>8(a)</span><i></i></div><h3>Business Development Program</h3><p>Application and market access planning.</p></article>
+          <article class="program-card glass" data-reveal style="--delay:.3s"><div class="program-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icon-sprite.svg#hubzone"></use></svg><span>HUBZONE</span><i></i></div><h3>Historically underutilized business zones</h3><p>Location and workforce eligibility.</p></article>
+          <article class="program-card glass" data-reveal style="--delay:.4s"><div class="program-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="assets/icon-sprite.svg#wosb"></use></svg><span>WOSB</span><i></i></div><h3>Women-owned small business</h3><p>Documentation and positioning.</p></article>
         </div>
         <p class="program-note">Momentum Strategies does not claim these certifications or represent the SBA.</p>
       </div>
