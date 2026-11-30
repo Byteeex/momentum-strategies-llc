@@ -17473,11 +17473,13 @@ function pM({ heading: a, imgSrc: l, href: r }) {
 const SM = [
   { heading: "Services", imgSrc: "assets/blueprint-meeting.webp", href: "#services" },
   { heading: "Our approach", imgSrc: "assets/la-construction.webp", href: "#approach" },
+  { heading: "Results", imgSrc: "assets/document-review.webp", href: "#results" },
   { heading: "About", imgSrc: "assets/houston-construction.webp", href: "#about" },
   { heading: "Start a conversation", imgSrc: "assets/contact-handshake.webp", href: "#contact" }
 ], TM = [
   { heading: "Services", imgSrc: "assets/blueprint-meeting.webp", href: "#services" },
   { heading: "Our approach", imgSrc: "assets/la-construction.webp", href: "#approach" },
+  { heading: "Results", imgSrc: "assets/document-review.webp", href: "#results" },
   { heading: "About", imgSrc: "assets/houston-construction.webp", href: "#about" },
   { heading: "Start a conversation", imgSrc: "assets/contact-handshake.webp", href: "#contact" }
 ], Sv = document.getElementById("interactive-hover-links-root");

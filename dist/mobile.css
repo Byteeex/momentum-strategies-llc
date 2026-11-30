@@ -11,8 +11,9 @@
   .menu-panel #interactive-hover-links-root a{display:flex;align-items:flex-end;min-height:126px;margin-bottom:12px;padding:20px;border:0;border-radius:14px;overflow:hidden;background-color:#18354b;background-size:cover;background-position:center;isolation:isolate}
   .menu-panel #interactive-hover-links-root a:nth-child(1){background-image:url('assets/blueprint-meeting.webp')}
   .menu-panel #interactive-hover-links-root a:nth-child(2){background-image:url('assets/la-construction.webp');background-position:center 76%}
-  .menu-panel #interactive-hover-links-root a:nth-child(3){background-image:url('assets/houston-construction.webp')}
-  .menu-panel #interactive-hover-links-root a:nth-child(4){background-image:url('assets/contact-handshake.webp')}
+  .menu-panel #interactive-hover-links-root a:nth-child(3){background-image:url('assets/document-review.webp')}
+  .menu-panel #interactive-hover-links-root a:nth-child(4){background-image:url('assets/houston-construction.webp')}
+  .menu-panel #interactive-hover-links-root a:nth-child(5){background-image:url('assets/contact-handshake.webp')}
   .menu-panel #interactive-hover-links-root a:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,23,38,.9),rgba(5,23,38,.28))}
   .menu-panel #interactive-hover-links-root a > div:first-child{max-width:100%}
   .menu-panel #interactive-hover-links-root a > div:first-child > span:first-child{color:#fff;font-size:clamp(1.55rem,6.4vw,2.3rem);line-height:1.12;text-shadow:0 2px 10px rgba(0,0,0,.3)}

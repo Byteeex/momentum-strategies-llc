@@ -106,6 +106,7 @@ function Link({ heading, imgSrc, href }: InteractiveLink) {
 export const INTERACTIVE_LINKS: InteractiveLink[] = [
   { heading: "Services", imgSrc: "assets/blueprint-meeting.webp", href: "#services" },
   { heading: "Our approach", imgSrc: "assets/la-construction.webp", href: "#approach" },
+  { heading: "Results", imgSrc: "assets/document-review.webp", href: "#results" },
   { heading: "About", imgSrc: "assets/houston-construction.webp", href: "#about" },
   { heading: "Start a conversation", imgSrc: "assets/contact-handshake.webp", href: "#contact" },
 ];
