@@ -56,14 +56,15 @@ main,.site-footer,.site-header{position:relative;z-index:1}
 .eyebrow-line{width:40px;height:1px;background:var(--accent);flex:none}
 .section-index{color:var(--text-secondary);letter-spacing:.15em}
 .hero{min-height:760px;height:100svh;max-height:1000px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--border);padding:110px 48px 85px;background-size:cover;background-position:center}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(8,8,8,.84) 0%,rgba(8,8,8,.57) 52%,rgba(8,8,8,.38) 100%),linear-gradient(0deg,rgba(8,8,8,.72),transparent 35%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(8,8,8,.48),rgba(8,8,8,.68) 50%,rgba(8,8,8,.48)),linear-gradient(0deg,rgba(8,8,8,.72),transparent 35%)}
 .hero::after{content:"";position:absolute;right:9%;top:23%;width:min(34vw,490px);aspect-ratio:1;border:1px solid rgba(197,160,89,.13);transform:rotate(45deg);pointer-events:none;z-index:1}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.72) saturate(.75);z-index:0;pointer-events:none}
-.hero-content{width:100%;max-width:1152px;position:relative;z-index:2}
+.hero-content{width:100%;max-width:1152px;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero .eyebrow{justify-content:center}
 .hero h1{font-size:clamp(4.1rem,8vw,8rem);line-height:.99;max-width:1100px;margin:27px 0 37px;letter-spacing:-.02em}
 .hero h1 em,.section-heading h2 em,.case-study h3 em,.contact-section h2 em{font-family:"Crimson Pro",Georgia,serif;font-weight:200;font-style:italic;color:var(--accent-soft);letter-spacing:-.035em}
-.hero-description{max-width:595px;color:rgba(255,255,255,.72);font:400 clamp(1.05rem,1.45vw,1.35rem)/1.65 "Crimson Pro",Georgia,serif}
-.hero-actions{display:flex;align-items:center;gap:35px;margin-top:43px}
+.hero-description{max-width:595px;margin-inline:auto;color:rgba(255,255,255,.72);font:400 clamp(1.05rem,1.45vw,1.35rem)/1.65 "Crimson Pro",Georgia,serif}
+.hero-actions{display:flex;align-items:center;justify-content:center;gap:35px;margin-top:43px}
 .gold-button{min-height:58px;display:inline-flex;align-items:center;justify-content:center;gap:27px;padding:0 27px;background:linear-gradient(135deg,#c5a059 0%,#b8860b 100%);color:#000;font:700 11px "Public Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;border:0;border-radius:0;transition:transform .5s var(--ease-lumina),box-shadow .5s var(--ease-lumina)}
 .gold-button:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(197,160,89,.24)}
 .gold-button span{font-size:18px;line-height:1}
@@ -205,7 +206,8 @@ main,.site-footer,.site-header{position:relative;z-index:1}
   .eyebrow{font-size:8px;letter-spacing:.22em}
   .hero{min-height:650px}
   .hero h1{font-size:clamp(2.8rem,12vw,4rem)}
-  .hero-actions{align-items:flex-start;flex-direction:column}
+  .hero .eyebrow-line{display:none}
+  .hero-actions{align-items:center;flex-direction:column}
   .gold-button{min-height:54px;font-size:10px;padding:0 19px}
   .hero-bottom span:first-child{display:none}
   .service-grid,.program-grid{grid-template-columns:1fr}
