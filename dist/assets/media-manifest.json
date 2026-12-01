@@ -1,0 +1,22 @@
+{
+  "capitolVideo": {
+    "file": "capitol-scroll.mp4",
+    "source": "Pexels video 6854091, General Marketing Service",
+    "durationSeconds": 12,
+    "resolution": "1280x720",
+    "frameRate": 24,
+    "sizeBytes": 3040198,
+    "treatment": "Muted, short GOP H.264 for scroll seeking"
+  },
+  "capitolPoster": {
+    "file": "capitol-reference.webp",
+    "source": "User supplied Capitol photograph",
+    "sizeBytes": 191712
+  },
+  "crmNavigation": {
+    "file": "crm-sidebar-sanitized.webp",
+    "source": "User supplied CRM screenshot",
+    "treatment": "Navigation-only crop; original records and profile excluded",
+    "sizeBytes": 16266
+  }
+}

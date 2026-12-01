@@ -2,20 +2,29 @@
 
 Source for the public website at https://byteeex.github.io/momentum-strategies-llc/.
 
-The site is a static single page. Content and semantic HTML live in `dist/index.html`. The design system and responsive layouts live in `src/lumina.css`; navigation, reveals, and the accessible capabilities explorer live in `src/lumina.ts`. The procedural Three.js architectural scene and scroll response live in `src/weave.ts`.
+This is a static, single-page site. Content and semantic HTML live in `dist/index.html`; responsive design lives in `src/lumina.css`; navigation, reveals, and scroll-driven motion live in `src/lumina.ts`. `npm run build` writes production CSS and JavaScript to `dist/react/`.
 
 ## Local development
 
 ```bash
 npm ci
 npm run build
-python -m http.server 4173 --directory dist
+npm run preview
 ```
 
-The build writes CSS and JavaScript to `dist/react/`. All local asset URLs are relative so the site works under the GitHub Pages repository path. Pushing to `main` triggers the GitHub Pages workflow.
+Open http://127.0.0.1:4174/. The preview server supports HTTP byte ranges, which are required to test seeking through the Capitol video. Python's basic `http.server` is unsuitable for that test.
 
-The 3D scene loads only when the story enters the viewport on screens wider than 760px. It pauses when offscreen or when the tab is hidden. Smaller screens, reduced-motion devices, and browsers without WebGL display the static architectural treatment. The page's essential text remains regular HTML.
+## Four chapters
 
-The existing images and video remain in `dist/assets/` for provenance and possible future use, but the current page does not load them. Their sources are documented in `PHOTO-CREDITS.md` and `VIDEO_SOURCE.md`.
+1. A supplied Capitol photo opens the page; existing licensed Capitol footage crossfades in and follows scroll position. The video is paused between scroll events and reverses when scrolling upward.
+2. Existing licensed office and blueprint photography moves subtly behind sequential capability descriptions. The photographs are illustrative stock imagery.
+3. The actual CRM navigation from the supplied screenshot appears in a perspective-animated interface. The original screenshot's records and profile are excluded from the public asset. The table is HTML with visibly labeled illustrative values.
+4. Editorial company, method, results, small-business pathway, team, and contact sections preserve the verified public content.
 
-Contact uses a `mailto:` link; there is no form backend or CRM integration in this repository. Results are attributed on the page to Momentum Strategies LLC.
+Mobile and reduced-motion layouts use static media and conventional scrolling. The contact action is a `mailto:` link; this repository has no form backend or public CRM integration.
+
+## Media
+
+`scripts/process-cinematic-media.ps1` re-encodes the Capitol clip and creates the poster and navigation-only CRM crop. Pass `-CapitolPhoto` and `-CrmScreenshot` to regenerate the user-supplied assets. Never place the raw CRM screenshot in `dist`. Asset details are in `dist/assets/media-manifest.json`, `VIDEO_SOURCE.md`, and `PHOTO-CREDITS.md`.
+
+Pushing to `main` triggers the GitHub Pages workflow. Feature branches do not deploy the live site.

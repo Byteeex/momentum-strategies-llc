@@ -10,5 +10,5 @@
     "allowImportingTsExtensions": true,
     "types": ["vite/client"]
   },
-  "include": ["src/lumina.ts", "src/weave.ts", "vite.config.ts"]
+  "include": ["src/lumina.ts", "vite.config.ts"]
 }
