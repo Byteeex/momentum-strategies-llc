@@ -26,10 +26,7 @@ if ($LASTEXITCODE -ne 0) { throw "Capitol poster processing failed." }
 
 if ($CrmScreenshot) {
   if (-not (Test-Path -LiteralPath $CrmScreenshot)) { throw "CRM screenshot was not found: $CrmScreenshot" }
-  # The source screenshot is 1387 x 724. Only its original 274 px navigation
-  # sidebar is retained; all records and the user profile are outside the crop.
-  & ffmpeg -y -hide_banner -loglevel error -i $CrmScreenshot -vf "crop=274:724:0:0" -frames:v 1 -c:v libwebp -quality 90 (Join-Path $assetDir "crm-sidebar-sanitized.webp")
-  if ($LASTEXITCODE -ne 0) { throw "CRM sidebar sanitization failed." }
+  Copy-Item -LiteralPath $CrmScreenshot -Destination (Join-Path $assetDir "crm-screenshot.png") -Force
 }
 
 $manifest = [ordered]@{
@@ -47,11 +44,11 @@ $manifest = [ordered]@{
     source = $(if ($CapitolPhoto) { "User supplied Capitol photograph" } else { "First frame of Capitol video" })
     sizeBytes = (Get-Item -LiteralPath $poster).Length
   }
-  crmNavigation = [ordered]@{
-    file = "crm-sidebar-sanitized.webp"
+  crmScreenshot = [ordered]@{
+    file = "crm-screenshot.png"
     source = "User supplied CRM screenshot"
-    treatment = "Navigation-only crop; original records and profile excluded"
-    sizeBytes = (Get-Item -LiteralPath (Join-Path $assetDir "crm-sidebar-sanitized.webp")).Length
+    treatment = "Original PNG, unaltered"
+    sizeBytes = (Get-Item -LiteralPath (Join-Path $assetDir "crm-screenshot.png")).Length
   }
 }
 $manifest | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $assetDir "media-manifest.json") -Encoding utf8

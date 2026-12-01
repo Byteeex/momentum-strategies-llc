@@ -13,10 +13,10 @@
     "source": "User supplied Capitol photograph",
     "sizeBytes": 191712
   },
-  "crmNavigation": {
-    "file": "crm-sidebar-sanitized.webp",
+  "crmScreenshot": {
+    "file": "crm-screenshot.png",
     "source": "User supplied CRM screenshot",
-    "treatment": "Navigation-only crop; original records and profile excluded",
-    "sizeBytes": 16266
+    "treatment": "Original PNG, unaltered",
+    "sizeBytes": 211996
   }
 }

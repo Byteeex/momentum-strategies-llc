@@ -99,30 +99,11 @@ p{line-height:1.7}
 .tech-intro{position:absolute;top:clamp(102px,11svh,140px);left:50%;width:min(100% - 80px,970px);text-align:center;transform:translateX(-50%);z-index:2}
 .tech-intro h2{font-size:clamp(43px,4.9vw,72px);margin:8px 0 16px}
 .tech-intro>p:last-child{max-width:710px;margin:auto;color:#d7e0e9cf;font-size:16px}
-.crm-perspective{position:absolute;left:50%;top:40%;width:min(86vw,1300px);height:clamp(300px,min(47vw,calc(100svh - 375px)),550px);min-height:0;perspective:1800px;transform:translate(-50%,-12%)}
-.crm-screen{width:100%;height:100%;display:grid;grid-template-columns:20% 80%;overflow:hidden;background:#fff;color:#111924;border:1px solid #d8dce1;box-shadow:0 45px 90px #0009,0 0 100px #abc0e02b;transform-style:preserve-3d;transform:rotateY(-16deg) rotateX(7deg) scale(.82);transform-origin:center center;will-change:transform,opacity}
-.crm-sidebar{background:#f4f6f8;overflow:hidden;border-right:1px solid #dce2e8}
-.crm-sidebar img{width:100%;height:100%;object-fit:fill}
-.crm-main{min-width:0;display:flex;flex-direction:column;font:400 12px/1.4 var(--font-ui)}
-.crm-toolbar{height:50px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 22px;border-bottom:1px solid #dce2e8;white-space:nowrap}
-.crm-crumb{font-weight:700}.crm-crumb span{color:#6a7484;font-weight:400;padding:0 6px}
-.crm-demo{color:#805b26;font-size:9px;letter-spacing:.08em;font-weight:700}
-.crm-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:20px 22px 16px}
-.crm-overline{color:#a17a42;font-size:9px;letter-spacing:.18em;font-weight:700}
-.crm-heading h3{font:700 25px/1.15 var(--font-display);letter-spacing:-.04em;margin:5px 0}
-.crm-heading p{margin:0;color:#637185;font-size:11px}
-.crm-filter{border:1px solid #cbd5df;padding:7px 12px;border-radius:4px;font-weight:700}
-.crm-table-wrap{overflow:auto;flex:1;margin:0 20px;border-top:1px solid #dce2e8}
-.crm-table{border-collapse:collapse;width:100%;min-width:640px;text-align:left}
-.crm-table th{padding:11px 10px;color:#5f6d7e;font-size:9px;letter-spacing:.07em;text-transform:uppercase;border-bottom:1px solid #dce2e8;background:#f7f9fb}
-.crm-table td{vertical-align:top;padding:16px 10px;border-bottom:1px solid #e1e5e9;border-right:1px solid #e9edf1;min-width:70px}
-.crm-table td:first-child{width:28%}.crm-table td:last-child{border-right:0}
-.crm-table strong,.crm-table small,.crm-table em{display:block}
-.crm-table strong{font-weight:700}.crm-table small{font-size:10px;color:#657588;margin-top:3px}
-.crm-table em{font-style:normal;color:#99763b;font-size:10px;margin-top:5px}
-.crm-row-button{display:inline-block;border:1px solid #ccd4dc;padding:6px 8px;border-radius:5px;white-space:nowrap;font-size:10px;font-weight:600}
-.crm-foot{padding:8px 20px;color:#607086;font-size:10px;background:#f8fafb}
-.tech-caption{position:absolute;left:50%;bottom:61px;width:min(100% - 70px,660px);text-align:center;transform:translateX(-50%);opacity:0;z-index:2}
+.crm-perspective{position:absolute;left:50%;top:40%;width:min(80vw,1000px);aspect-ratio:1387/724;perspective:1800px;transform:translate(-50%,-12%)}
+.crm-screen{display:block;width:100%;height:100%;overflow:hidden;background:#fff;border:1px solid #d8dce1;box-shadow:0 45px 90px #0009,0 0 100px #abc0e02b;transform-style:preserve-3d;transform:rotateY(-16deg) rotateX(7deg) scale(.82);transform-origin:center center;will-change:transform,opacity}
+.crm-screen img{display:block;width:100%;height:100%;object-fit:contain}
+.crm-screen:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+.tech-caption{position:absolute;left:50%;bottom:8px;width:min(100% - 70px,660px);text-align:center;transform:translateX(-50%);opacity:0;z-index:2}
 .tech-caption p{font-size:17px;color:#e5eaf0;margin:7px 0 0}
 .technology-stage .stage-bottom,.technology-stage .chapter-index{display:none}
 .technology-stage:after{content:"";position:absolute;inset:0;z-index:5;background:var(--cream);opacity:var(--out,0);pointer-events:none}
@@ -196,7 +177,7 @@ p{line-height:1.7}
 @media(max-width:1100px){
   .site-header{padding-inline:28px}.shell{width:min(100% - 56px,1300px)}
   .primary-nav{gap:20px}.services-photo-detail{right:4%;width:33%}
-  .crm-perspective{width:91vw}.crm-demo{font-size:8px}
+  .crm-perspective{width:91vw}
   .case-feature{gap:35px;padding:50px}.case-figure{padding-left:35px}
 }
 @media(max-width:760px){
@@ -241,17 +222,8 @@ p{line-height:1.7}
   .tech-intro{position:relative;left:auto;top:auto;transform:none;width:100%}
   .tech-intro h2{font-size:clamp(39px,8.4vw,56px)}
   .tech-intro>p:last-child{font-size:14px}
-  .crm-perspective{position:relative;left:auto;top:auto;width:100%;height:440px;min-height:0;transform:none;perspective:none}
-  .crm-screen{transform:none!important;opacity:1!important;display:block}
-  .crm-sidebar{display:none}
-  .crm-main{height:100%}
-  .crm-toolbar{padding:8px 12px;height:auto;min-height:60px;flex-wrap:wrap;align-content:center;gap:4px}
-  .crm-crumb{font-size:10px;width:100%}
-  .crm-demo{font-size:7px;max-width:none;white-space:normal;text-align:left}
-  .crm-heading{padding:12px}
-  .crm-heading h3{font-size:19px}.crm-filter{display:none}
-  .crm-table-wrap{margin:0 12px}
-  .crm-table{min-width:640px}
+  .crm-perspective{position:relative;left:auto;top:auto;width:100%;height:auto;min-height:0;transform:none;perspective:none}
+  .crm-screen{transform:none!important;opacity:1!important}
   .tech-caption{position:relative;left:auto;bottom:auto;transform:none;width:100%;opacity:1!important}
   .tech-caption p{font-size:15px}
   .technology-stage .stage-bottom{bottom:18px}
@@ -305,7 +277,7 @@ p{line-height:1.7}
   .js .service-item{position:relative;opacity:1;transform:none;visibility:visible;padding:16px 0;border-bottom:1px solid #ffffff55}
   .technology-stage{height:auto;min-height:880px;position:relative;padding:130px 20px 100px}
   .tech-intro,.crm-perspective,.tech-caption{position:relative;left:auto;top:auto;bottom:auto;transform:none;width:100%;margin:0 auto 35px}
-  .crm-perspective{height:min(50vw,550px);perspective:none}
+  .crm-perspective{height:auto;perspective:none}
   .crm-screen{transform:none!important;opacity:1!important}
   .tech-caption{opacity:1!important}
   .js [data-reveal]{opacity:1;transform:none}
