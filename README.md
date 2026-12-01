@@ -1,11 +1,8 @@
 # Momentum Strategies LLC website
 
-The source for the Momentum Strategies LLC landing page, deployed at
-https://byteeex.github.io/momentum-strategies-llc/.
+Source for the public website at https://byteeex.github.io/momentum-strategies-llc/.
 
-The page is static HTML in `dist/index.html`. The Lumina visual system lives in
-`src/lumina.css`; interaction, reveal motion, and the optional Three.js
-background live in `src/lumina.ts` and `src/weave.ts`.
+The site is a static single page. Content and semantic HTML live in `dist/index.html`. The design system and responsive layouts live in `src/lumina.css`; navigation, reveals, and the accessible capabilities explorer live in `src/lumina.ts`. The procedural Three.js architectural scene and scroll response live in `src/weave.ts`.
 
 ## Local development
 
@@ -15,15 +12,10 @@ npm run build
 python -m http.server 4173 --directory dist
 ```
 
-The build writes optimized JavaScript and CSS to `dist/react/`. All asset
-URLs are relative so the site works under the GitHub Pages repository path.
-The Three.js background falls back to the static charcoal and gold treatment
-on smaller screens, reduced-motion devices, or browsers without WebGL. The hero
-video falls back to its poster when motion is reduced.
+The build writes CSS and JavaScript to `dist/react/`. All local asset URLs are relative so the site works under the GitHub Pages repository path. Pushing to `main` triggers the GitHub Pages workflow.
 
-## Deployment
+The 3D scene loads only when the story enters the viewport on screens wider than 760px. It pauses when offscreen or when the tab is hidden. Smaller screens, reduced-motion devices, and browsers without WebGL display the static architectural treatment. The page's essential text remains regular HTML.
 
-Pushing to `main` runs the GitHub Pages workflow and publishes `dist/`.
-See `PHOTO-CREDITS.md` and `VIDEO_SOURCE.md` for the existing media sources.
-The restored agency and program icons are from Lucide; their license is in
-`dist/assets/LUCIDE-LICENSE.txt`.
+The existing images and video remain in `dist/assets/` for provenance and possible future use, but the current page does not load them. Their sources are documented in `PHOTO-CREDITS.md` and `VIDEO_SOURCE.md`.
+
+Contact uses a `mailto:` link; there is no form backend or CRM integration in this repository. Results are attributed on the page to Momentum Strategies LLC.
